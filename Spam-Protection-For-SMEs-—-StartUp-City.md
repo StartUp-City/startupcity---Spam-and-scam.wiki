@@ -1,0 +1,13 @@
+The data breach is one among the most important threats to any organization. Big companies manage to bounce at any data breach or cyber attack, but small companies run out within months. Cyber security is extremely important for any sized organization, especially when it involves safeguarding and empowering businesses from spams. Several abnormalities constitute suspicious activity, attempting to control and deteriorate SMEs and their network security. to spot the character of the info hack, a business must recognize suspicious behavior. this may help a corporation in taking and implementing corrective measure to attenuate the threat and curb damage. There are specific activities intimately that companies should keep an eye fixed out. Check them out!
+**• Database activity**
+In case of bizarre activity within the database, it might be that of internal or external attacks. it’s imperative to observe out for vital signs like an abnormal growth in data traffic, changes made to permissions or changes in users, and more.
+**• Unusual user access**
+An external hacker is trying to realize access to a business network when there are suspicious changes within the user’s account. Accounts being accessed, at odd hours, and multiple failed login attempts should be tracked.
+**• Abuse of accounts**
+It is an indoor attack when privileged accounts are abused. searching for odd sharing access, access to sensitive information when it isn’t needed or modified audits is important .
+**• Changes to flies**
+Configuration changes made to files is another sign of knowledge attack. This might mean that the hacker has access to the network and trying to hide the trail.
+**• Network behavior**
+If there are any strange changes within the network’s performance, a corporation should look out for unauthorized scans. Any violations of protocol or traffic that have odd targets or origins are critical signs of an external hack.
+Cyber Security and data protection is significant for each organization, whether it’s an SME or an outsized corporation. Cyber attacks not only cost a business financially but also defame the brand’s image and reputation. Hackers are continually finding new ways to interrupt in, even with more advanced technology and security protocol in situ . Businesses got to be two steps ahead when it involves cybersecurity.
+**Read More: [Startup City Magazine](https://www.startupcity.com/)**
